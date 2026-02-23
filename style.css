@@ -10,7 +10,7 @@
     align-items: center;
     padding: 5px;
     background-color: rgb(175, 10, 10);
-    color: black;
+    color: rgb(255, 255, 255);
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
@@ -76,4 +76,13 @@ body{
 
 #escalacao-titulo{
     text-align: center;
+}
+
+footer{
+    background-color: rgb(175, 10, 10);
+    padding: 10px;
+    text-align: center;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: rgb(255, 255, 255);
+    
 }
