@@ -31,6 +31,7 @@ body{
     flex-wrap: wrap;
     display: flex;
     gap: 20px;
+    padding: 100px;
 }
 
 .noticia{
@@ -55,7 +56,7 @@ body{
     flex-wrap: wrap;
     display: flex;
     gap: 20px;
-    padding: 100px;
+    padding: 50px;
 }
 
 .jogadores{
@@ -71,4 +72,8 @@ body{
     border-radius: 5px;
     padding: 2px;
     width: 300px;
+}
+
+#escalacao-titulo{
+    text-align: center;
 }
